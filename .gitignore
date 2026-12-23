@@ -1,0 +1,19 @@
+# Saídas de compilação Delphi
+Win32/
+Win64/
+*.exe
+*.dcu
+*.ddp
+*.dcp
+*.dpl
+*.bpl
+*.map
+*.drc
+*.rsm
+*.identcache
+*.stat
+*.local
+__history/
+__recovery/
+*.~*
+*.dproj.local

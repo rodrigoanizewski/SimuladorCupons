@@ -1,0 +1,24 @@
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Hortifruti (simulacao)"
+      VALUE "FileDescription", "Simulador de Cupons Fiscais - Hortifruti"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "InternalName", "SimuladorCuponsHortifruti"
+      VALUE "OriginalFilename", "SimuladorCuponsHortifruti.exe"
+      VALUE "ProductName", "Simulador de Cupons Fiscais - Hortifruti"
+      VALUE "ProductVersion", "1.0.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END
